@@ -1,27 +1,35 @@
-/* Original botanical artwork stays in the outer gutters, clear of the reading area. */
+@font-face {
+  font-family: "Mr Dafoe";
+  src: url("assets/fonts/MrDafoe-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/* A faint botanical underpainting sits below every section and its cards. */
 body::before,
 body::after {
   content: "";
   position: fixed;
-  inset-block: 0;
+  inset: 0;
   z-index: 0;
   pointer-events: none;
-  background: url("assets/botanical/purple-rain-botanical-v1.webp") center top / 125px auto repeat-y;
-  mask-image: linear-gradient(to right, #000 35%, transparent);
-  opacity: .48;
+  background: url("assets/botanical/purple-rain-botanical-v1.webp") center -180px / 480px auto repeat;
+  mask-image: radial-gradient(ellipse at 60% 44%, #0008, #000c 60%, #000);
+  opacity: .065;
 }
-body::before { left: 0; width: 38px; }
 body::after {
-  right: 0;
+  left: auto;
   width: clamp(30px, calc((100vw - 1480px) / 2), 140px);
   background-position: center 140px;
   background-size: 170px auto;
+  background-repeat: repeat-y;
+  mask-image: linear-gradient(to right, #000 35%, transparent);
   transform: scaleX(-1);
-  opacity: .52;
+  opacity: .22;
 }
 main { position: relative; z-index: 1; }
 .design-credit {
-  margin: 0 0 24px;
+  margin: 16px 0 0;
   color: #786583;
   font-size: 14px;
   line-height: 1.6;
@@ -38,12 +46,36 @@ main { position: relative; z-index: 1; }
   color: #522379;
   text-shadow: 0 2px 8px #70419d20;
 }
+.masthead h1 em {
+  display: inline-block;
+  padding-inline: .015em .06em;
+  font-family: "Mr Dafoe", Caveat, cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-synthesis: none;
+  font-size: 1.04em;
+  letter-spacing: 0;
+  text-shadow: 1px 1px 0 #d5c49a90, 0 3px 8px #70429b18;
+}
+.hero-lede .hand-note,
+.motivation-recordings figcaption strong {
+  font-family: "Mr Dafoe", Caveat, cursive;
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: 28px;
+  letter-spacing: .01em;
+}
+.motivation-recordings figcaption {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
 @media (max-width: 1100px) {
-  body::before, body::after { width: 18px; opacity: .28; }
+  body::after { width: 18px; opacity: .15; }
 }
 @media (max-width: 650px) {
-  body::before, body::after { display: none; }
-  .design-credit { margin-bottom: 20px; }
+  body::before { background-size: 380px auto; opacity: .045; }
+  body::after { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .design-credit a { transition: none; }
