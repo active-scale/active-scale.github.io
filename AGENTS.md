@@ -4,7 +4,7 @@ User-approved preferences collected while designing this project. Apply these to
 
 ## Visual identity
 
-- Place the exact short credit “Inspired by Purple Rain” immediately below the hero’s “in short” paragraph and link the album name to the official music video. Use original, transparent botanical artwork as a very faint background layer across the whole page, with quieter detail beneath central reading areas. Keep the scroll-blended background and opaque content cards. On phones reduce the floral opacity further. Use the brush-script Mr Dafoe for the expressive hero phrase and a few short artistic captions; preserve readable body, navigation, author, diagram, and numeric typography.
+- Place the exact short credit “Inspired by Purple Rain” immediately below the hero’s “in short” paragraph and link the album name to the official music video. Use original, transparent botanical artwork as a softly visible background layer across the whole page, with quieter detail beneath central reading areas. Keep the scroll-blended background and opaque content cards. On phones reduce the floral opacity further. Use the brush-script Mr Dafoe only for the hero’s “look around.” phrase; keep the existing Caveat style for other handwritten notes and captions; preserve readable body, navigation, author, diagram, and numeric typography.
 
 - Preserve the original ActiveScale wordmark and purple identity. Keep the simulation environment neutral and realistic, with silver/black robot materials.
 - Use light backgrounds that blend gradually with scroll. Avoid abrupt chapter color bands, near-black purple, and a separately painted sidebar panel.

@@ -10,4 +10,4 @@ Use case: stylized-concept. Asset type: original transparent botanical ornament 
 
 ## Expressive typography
 
-Short artistic phrases use Mr Dafoe, a brush-script alternative selected for its slanted, connected strokes. It is an interpretation of the album’s lettering mood, not its original custom lettering. Self-hosted font: `../fonts/MrDafoe-Regular.ttf`; the unmodified SIL Open Font License is bundled as `../fonts/MrDafoe-OFL.txt`. Source: https://github.com/google/fonts/tree/main/ofl/mrdafoe . Body and technical typography are unchanged.
+Only the hero’s “look around.” phrase uses Mr Dafoe, a brush-script alternative selected for its slanted, connected strokes. It is an interpretation of the album’s lettering mood, not its original custom lettering. Self-hosted font: `../fonts/MrDafoe-Regular.ttf`; the unmodified SIL Open Font License is bundled as `../fonts/MrDafoe-OFL.txt`. Source: https://github.com/google/fonts/tree/main/ofl/mrdafoe . Other handwritten notes retain Caveat. Body and technical typography are unchanged.
