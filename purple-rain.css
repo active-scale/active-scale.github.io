@@ -1,0 +1,50 @@
+/* Original botanical artwork stays in the outer gutters, clear of the reading area. */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset-block: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: url("assets/botanical/purple-rain-botanical-v1.webp") center top / 125px auto repeat-y;
+  mask-image: linear-gradient(to right, #000 35%, transparent);
+  opacity: .48;
+}
+body::before { left: 0; width: 38px; }
+body::after {
+  right: 0;
+  width: clamp(30px, calc((100vw - 1480px) / 2), 140px);
+  background-position: center 140px;
+  background-size: 170px auto;
+  transform: scaleX(-1);
+  opacity: .52;
+}
+main { position: relative; z-index: 1; }
+.design-credit {
+  margin: 0 0 24px;
+  color: #786583;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.design-credit a {
+  display: inline-block;
+  color: #70419d;
+  text-decoration: underline;
+  text-decoration-color: #c9b0db;
+  text-underline-offset: 3px;
+  transition: color .18s ease, text-shadow .18s ease;
+}
+.design-credit a:hover {
+  color: #522379;
+  text-shadow: 0 2px 8px #70419d20;
+}
+@media (max-width: 1100px) {
+  body::before, body::after { width: 18px; opacity: .28; }
+}
+@media (max-width: 650px) {
+  body::before, body::after { display: none; }
+  .design-credit { margin-bottom: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .design-credit a { transition: none; }
+}

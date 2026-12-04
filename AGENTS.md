@@ -4,6 +4,8 @@ User-approved preferences collected while designing this project. Apply these to
 
 ## Visual identity
 
+- Credit Prince’s Purple Rain album in a short line before the main heading, linking to the official music video. Use original, transparent botanical artwork in the outer gutters, gently fading toward the content; preserve the scroll-blended background and keep flowers clear of text, navigation, and controls. Hide edge decoration on narrow phones.
+
 - Preserve the original ActiveScale wordmark and purple identity. Keep the simulation environment neutral and realistic, with silver/black robot materials.
 - Use light backgrounds that blend gradually with scroll. Avoid abrupt chapter color bands, near-black purple, and a separately painted sidebar panel.
 - Keep the wordmark immediately above the side contents navigation. The current chapter is italic; a draggable robot marks reading progress. Clicking the robot starts automatic reading; manual scrolling or interaction stops it.
