@@ -2,7 +2,7 @@
 
 The site's purple palette and botanical border are inspired by Prince's *Purple Rain* album, at the project author's request. The hero credit links to [Prince — Purple Rain (Official Video)](https://www.youtube.com/watch?v=TvnYmWpD_T8).
 
-The flowers are a newly generated composition, not extracted from the album cover. Created with the built-in `image_gen__imagegen` tool using `transparent_background: true`, with no reference images. The PNG is 724 × 2172 RGBA. The WebP is a lossless, pixel-identical derivative used by CSS; about 71% of the pixels are fully transparent. The credit sits below the hero’s “in short” paragraph. The ornament is a faint full-page underpainting behind content, with reduced contrast in the central reading area and still lower opacity on phones. Opaque cards keep figures clear.
+The flowers are a newly generated composition, not extracted from the album cover. Created with the built-in `image_gen__imagegen` tool using `transparent_background: true`, with no reference images. The PNG is 724 × 2172 RGBA. The WebP is a lossless, pixel-identical derivative used by CSS; about 71% of the pixels are fully transparent. The short credit “Inspired by Purple Rain” sits below the hero’s “in short” paragraph. The ornament is a faint full-page underpainting behind content, with reduced contrast in the central reading area and still lower opacity on phones. Opaque cards keep figures clear.
 
 ## Final generation prompt
 
